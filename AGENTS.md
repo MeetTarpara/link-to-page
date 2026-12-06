@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep clinic details, contact hours, editable placeholders, and feature flags in `src/data/siteConfig.ts` so every page uses one source of truth.
+- Use TanStack Start file-based routes and route-level metadata; keep clinic interactions browser-side and database-free to honor the static-site requirement.

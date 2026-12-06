@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" role="img" aria-labelledby="title description">
+  <title id="title">Portrait placeholder</title>
+  <desc id="description">A gentle illustrated silhouette for the clinic portrait placeholder.</desc>
+  <rect width="720" height="820" fill="#EFE6DD"/>
+  <circle cx="564" cy="150" r="116" fill="#B57C6A" opacity=".55"/>
+  <path d="M0 595c110-91 206-137 303-132 92 4 175 47 258 115 56 46 109 81 159 99v143H0z" fill="#D9C5B7"/>
+  <path d="M105 820c17-150 72-267 158-329 34-25 67-38 97-38 47 0 92 24 131 68 64 73 105 177 125 299z" fill="#4A6B5D"/>
+  <path d="M236 343c0-120 58-194 125-194 80 0 137 74 137 194 0 105-56 180-136 180-74 0-126-73-126-180" fill="#A96E5C"/>
+  <path d="M226 347c-21-83-9-180 43-225 30-26 72-40 116-40 86 0 155 56 162 150-41-12-66-38-88-72-38 44-103 69-229 72-2 37 2 77-4 115" fill="#1E1B18"/>
+  <path d="M302 493c17 25 37 39 61 39 26 0 48-14 66-40l48 35c-31 50-70 77-114 77-45 0-85-26-114-76z" fill="#F9F3ED"/>
+  <path d="M289 827c9-98 32-166 69-202 13 19 29 29 48 29 20 0 38-10 53-30 37 38 60 105 67 203z" fill="#F9F3ED"/>
+  <path d="M360 622h36v-45h45v-36h-45v-45h-36v45h-45v36h45z" fill="#B57C6A"/>
+  <path d="M61 145c61-61 151-93 244-85" fill="none" stroke="#4A6B5D" stroke-width="3" opacity=".35"/>
+</svg>
