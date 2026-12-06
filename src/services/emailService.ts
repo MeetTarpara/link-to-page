@@ -55,7 +55,7 @@ async function submitForm(
         from_name: "Nirvaya Website",
         replyto: replyTo || siteConfig.contact.email,
         message: readableMessage,
-        botcheck: data.botcheck ?? "",
+        botcheck: data["botcheck"] ?? "",
       }),
     });
 
